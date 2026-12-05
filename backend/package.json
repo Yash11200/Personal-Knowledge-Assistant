@@ -1,0 +1,29 @@
+{
+  "name": "personal-knowledge-assistant-backend",
+  "version": "1.0.0",
+  "description": "Lightweight RAG / Agent System - Backend (MERN + Ollama)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node src/utils/seed.js"
+  },
+  "keywords": ["rag", "ollama", "mern", "knowledge-assistant", "vector-search"],
+  "author": "Yash Puranik",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "mammoth": "^1.8.0",
+    "mongoose": "^8.6.0",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
